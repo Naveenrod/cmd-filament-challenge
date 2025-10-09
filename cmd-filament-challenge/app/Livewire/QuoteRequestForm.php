@@ -68,9 +68,7 @@ class QuoteRequestForm extends Component implements HasForms
                         Forms\Components\DateTimePicker::make('booking_date')
                             ->label('Preferred Date & Time')
                             ->required()
-                            ->seconds(false)
-                            ->timezone('UTC')
-                            ->displayFormat('Y-m-d H:i')
+                            ->native(false)
                             ->minDate(now()),
                         
                         Forms\Components\TextInput::make('duration')

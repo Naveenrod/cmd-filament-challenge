@@ -19,9 +19,9 @@ enum ServiceType: string
     public function hourlyRateCents(): int
     {
         return match($this) {
-            self::CLEANING => 40,
-            self::MAINTENANCE => 50,
-            self::INSPECTIONS => 70,
+            self::CLEANING => 4000,
+            self::MAINTENANCE => 5000,
+            self::INSPECTIONS => 7000,
         };
     }
 }
